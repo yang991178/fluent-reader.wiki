@@ -1,1 +1,1 @@
-Welcome to the fluent-reader wiki!
+Welcome to the Fluent Reader wiki.
