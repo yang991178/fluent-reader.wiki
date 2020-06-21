@@ -6,6 +6,7 @@
 | :---: | --- |
 |`Tab` | Switch focus between articles and menu |
 | `F1` | Toggle menu |
+| `F2` | Toggle search |
 | `F5` | Refresh |
 | `F6` | Mark all as read |
 | `F7` | Toggle notifications |
