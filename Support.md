@@ -1,3 +1,22 @@
+## Rules
+
+### Getting started
+
+You can set up series of rules that are specific to each subscription source. Rules are executed in order and can be cascaded. 
+To test the effects of rules, input the title and content of an article into the bottom of the page after creating a rule. 
+
+Simply entering the desired keywords works for most use cases, 
+but it is recommended for users to [learn more about regular expressions](https://en.wikipedia.org/wiki/Regular_expression). 
+Entering `.` in the regular expression field would result in a rule that matches all articles.
+
+### Sending push notifications
+
+Starting from version 0.6.0, rules can be used in conjunction with the "fetch automatically" option under "preferences". 
+When an article that matches a rule with the action "notify if fetched in background" arrives, a notification with the title 
+of the article would be sent. 
+
+To turn off sound for notifications, go to the system settings. 
+
 ## Keyboard shortcuts
 
 ### Global
