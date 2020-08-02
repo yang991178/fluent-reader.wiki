@@ -1,3 +1,20 @@
+## Services
+
+Starting from Version 0.7.0, you can use Fluent Reader with RSS services to enable syncing with other devices. 
+
+If you have local sources prior to connecting to a service that share the same source URLs, local articles will 
+be removed while custom rules and preferences will be kept. You can opt to import groups from services, but they 
+will not stay synced with the service once imported. 
+
+Currently, the following services are supported. To suggest a new service, see [this issue](https://github.com/yang991178/fluent-reader/issues/23).
+
+### Fever API
+
+Supported since Version 0.7.0.
+
+Tested with [Tiny Tiny RSS Fever plugin](https://github.com/HenryQW/tinytinyrss-fever-plugin). 
+Miniflux won't work as of release 2.0.22 due to [an issue in their Fever API implementation](https://github.com/miniflux/miniflux/issues/750).
+
 ## Rules
 
 ### Getting started
