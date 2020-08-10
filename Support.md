@@ -11,8 +11,8 @@ Currently, the following services are supported. To suggest a new service, see [
 
 Supported since Version 0.7.0.
 
-Tested with [Tiny Tiny RSS Fever plugin](https://github.com/HenryQW/tinytinyrss-fever-plugin) and Fresh RSS. 
-Miniflux won't work as of release 2.0.22 due to [an issue in their Fever API implementation](https://github.com/miniflux/miniflux/issues/750).
+Tested with [Tiny Tiny RSS Fever plugin](https://github.com/HenryQW/tinytinyrss-fever-plugin), Fresh RSS, 
+and Miniflux builds after August 9, 2020.
 
 ## Rules
 
@@ -27,7 +27,7 @@ Entering `.` in the regular expression field would result in a rule that matches
 
 ### Sending push notifications
 
-Starting from version 0.6.0, rules can be used in conjunction with the "fetch automatically" option under "preferences". 
+Starting from Version 0.6.0, rules can be used in conjunction with the "fetch automatically" option under "preferences". 
 When an article that matches a rule with the action "notify if fetched in background" arrives, a notification with the title 
 of the article would be sent. 
 
