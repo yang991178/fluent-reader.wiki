@@ -14,6 +14,10 @@ Supported since Version 0.7.0.
 Tested with [Tiny Tiny RSS Fever plugin](https://github.com/HenryQW/tinytinyrss-fever-plugin), Fresh RSS, 
 and Miniflux builds after August 9, 2020.
 
+### Feedbin
+
+Supported since Version 0.7.3.
+
 ## Rules
 
 ### Getting started
