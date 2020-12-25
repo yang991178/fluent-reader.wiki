@@ -18,6 +18,18 @@ and Miniflux builds after August 9, 2020.
 
 Supported since Version 0.7.3.
 
+### Google Reader API
+
+Supported since Version 0.9.0.
+
+Tested with The Old Reader (endpoint: `https://theoldreader.com`) and BazQuz Reader (endpoint: `https://www.bazqux.com`).
+
+### Inoreader
+
+Supported since Version 0.9.0.
+
+If you repeatedly observe connection error after inputting correct credentials, it may be because the app is being [rate limited by Inoreader](https://www.inoreader.com/developers/rate-limiting). Please try again a few days later as it may take time to increase the limit.
+
 ## Rules
 
 ### Getting started
