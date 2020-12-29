@@ -28,7 +28,7 @@ Tested with The Old Reader (endpoint: `https://theoldreader.com`) and BazQuz Rea
 
 Supported since Version 0.9.0.
 
-If you repeatedly observe connection errors after inputting correct credentials, it may be because the app is being [rate limited by Inoreader](https://www.inoreader.com/developers/rate-limiting). Please try again a few days later as it may take time to increase the limit.
+If you repeatedly observe connection errors after inputting correct credentials, it may be because the app is being [rate limited by Inoreader](https://www.inoreader.com/developers/rate-limiting). To get around this, users would have to [create and provide their own API Key for Inoreader here using this link](https://www.innoreader.com/all_articles#preferences-developer) starting from Version 0.9.1.
 
 ## Rules
 
